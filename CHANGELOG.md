@@ -3,6 +3,7 @@
 ## 2.25.0
 
 - [add]: Added Twint
+- [add]: Added Wero
 
 ## 2.24.2
 
