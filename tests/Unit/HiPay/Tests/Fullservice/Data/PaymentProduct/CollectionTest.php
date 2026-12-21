@@ -49,7 +49,7 @@ class CollectionTest extends TestCase
     public function testGetItems()
     {
         $collection = Collection::getItems();
-        $this->assertCount(49, $collection);
+        $this->assertCount(51, $collection);
 
         foreach ($collection as $item) {
             $this->assertInstanceOf("HiPay\Fullservice\Data\PaymentProduct", $item);
