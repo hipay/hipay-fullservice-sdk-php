@@ -13,7 +13,7 @@
     "lint": "phpcs -p --standard=PHPCompatibility lib/ tests/"
   },
   "homepage": "https://hipay.com/product-enterprise/",
-  "version": "2.24.2",
+  "version": "2.25.0",
   "license": "Apache-2.0",
   "authors": [
     {
@@ -37,7 +37,7 @@
     "phpcompatibility/php-compatibility": "^9.3",
     "dealerdirect/phpcodesniffer-composer-installer": "^0.7.1",
     "friendsofphp/php-cs-fixer": "^3.2",
-    "vlucas/phpdotenv": "^4.2.1",
+    "vlucas/phpdotenv": "^5.8.1",
     "yoast/phpunit-polyfills": "^1.0"
   },
   "autoload": {
